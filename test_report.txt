@@ -1,0 +1,50 @@
+PS D:\Baithuchanh11> node character_init.js
+Character {
+  name: 'Neo',
+  classType: 'Hacker',
+  level: 1,
+  hp: 100,
+  isAlive: true,
+  inventory: [ 'Sword' ]
+}
+Character {
+  name: 'Trinity',
+  classType: 'Gunner',
+  level: 1,
+  hp: 100,
+  isAlive: true,
+  inventory: []
+}
+Character {
+  name: '',
+  classType: 'Hacker',
+  level: 1,
+  hp: 100,
+  isAlive: true,
+  inventory: []
+}
+Character {
+  name: 'Neo',
+  classType: undefined,
+  level: 1,
+  hp: 100,
+  isAlive: true,
+  inventory: []
+}
+Character {
+  name: 12345,
+  classType: 'Hacker',
+  level: 1,
+  hp: 100,
+  isAlive: true,
+  inventory: []
+}
+Character {
+  name: 'Neo',
+  classType: { role: 'Hacker' },
+  level: 1,
+  hp: 100,
+  isAlive: true,
+  inventory: []
+}
+1000
